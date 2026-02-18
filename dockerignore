@@ -1,0 +1,21 @@
+# Entornos virtuales (el tuyo se llama venv311)
+venv311/
+venv/
+.venv/
+
+# Cache de Python
+**/__pycache__/
+*.py[cod]
+
+# Base de datos local (solo por seguridad)
+*.sqlite3
+db.sqlite3
+
+# Git y configuración de editores
+.git/
+.vscode/
+.idea/
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
